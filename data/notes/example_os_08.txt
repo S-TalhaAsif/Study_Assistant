@@ -1,0 +1,1 @@
+A deadlock can occur when processes wait indefinitely for resources held by each other.

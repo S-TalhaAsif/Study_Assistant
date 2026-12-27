@@ -1,0 +1,1 @@
+Round-robin scheduling gives each ready task a time slice in cyclic order.

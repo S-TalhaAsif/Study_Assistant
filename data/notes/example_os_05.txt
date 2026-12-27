@@ -1,0 +1,1 @@
+A scheduler selects a ready process or thread to run on a CPU.

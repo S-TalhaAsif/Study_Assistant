@@ -1,0 +1,1 @@
+Virtual memory maps virtual addresses to physical memory.

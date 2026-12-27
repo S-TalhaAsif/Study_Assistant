@@ -1,0 +1,1 @@
+A thread is an execution unit within a process that shares the process address space.

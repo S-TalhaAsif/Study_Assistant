@@ -1,0 +1,1 @@
+A page fault occurs when a required page is not currently mapped in physical memory.

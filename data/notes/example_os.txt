@@ -1,0 +1,16 @@
+Operating systems manage hardware resources and provide services to applications.
+A process is a program in execution with its own address space.
+A thread is an execution unit within a process that shares the process address space.
+A context switch saves the state of one execution unit and restores another.
+A scheduler selects a ready process or thread to run on a CPU.
+A semaphore is a synchronization primitive that maintains a counter.
+A mutex provides mutual exclusion so one owner can enter a critical section at a time.
+A deadlock can occur when processes wait indefinitely for resources held by each other.
+Virtual memory maps virtual addresses to physical memory.
+A page is a fixed-size block of virtual memory.
+A page fault occurs when a required page is not currently mapped in physical memory.
+A translation lookaside buffer caches recent virtual-to-physical address translations.
+A file system organizes files and directories on storage.
+A system call allows a program to request a service from the kernel.
+Round-robin scheduling gives each ready task a time slice in cyclic order.
+A race condition occurs when the outcome depends on the timing of concurrent operations.

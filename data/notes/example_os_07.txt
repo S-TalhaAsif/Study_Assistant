@@ -1,0 +1,1 @@
+A mutex provides mutual exclusion so one owner can enter a critical section at a time.

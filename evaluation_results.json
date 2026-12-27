@@ -1,0 +1,125 @@
+{
+  "retrieval_hit_rate": 0.9411764705882353,
+  "questions": [
+    {
+      "question": "What is a process?",
+      "expected_phrase": "program in execution",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is a thread?",
+      "expected_phrase": "execution unit",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What does a context switch do?",
+      "expected_phrase": "saves the state",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What does a scheduler select?",
+      "expected_phrase": "ready process",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is a semaphore?",
+      "expected_phrase": "counter",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is a mutex?",
+      "expected_phrase": "mutual exclusion",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is deadlock?",
+      "expected_phrase": "wait indefinitely",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What does virtual memory map?",
+      "expected_phrase": "virtual addresses",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is a page?",
+      "expected_phrase": "fixed-size block",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is a page fault?",
+      "expected_phrase": "not currently mapped",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What does a TLB cache?",
+      "expected_phrase": "address translations",
+      "retrieval_hit": false,
+      "empty_retrieval": true
+    },
+    {
+      "question": "What does a file system organize?",
+      "expected_phrase": "files and directories",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is a system call?",
+      "expected_phrase": "service from the kernel",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "How does round-robin scheduling work?",
+      "expected_phrase": "time slice",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is a race condition?",
+      "expected_phrase": "timing of concurrent",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What do threads share?",
+      "expected_phrase": "address space",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "Who enters a critical section with a mutex?",
+      "expected_phrase": "one owner",
+      "retrieval_hit": true,
+      "empty_retrieval": false
+    },
+    {
+      "question": "What is the capital of Peru?",
+      "expected_phrase": null,
+      "retrieval_hit": null,
+      "empty_retrieval": true
+    },
+    {
+      "question": "How do I bake sourdough?",
+      "expected_phrase": null,
+      "retrieval_hit": null,
+      "empty_retrieval": true
+    },
+    {
+      "question": "What is the chemical formula of water?",
+      "expected_phrase": null,
+      "retrieval_hit": null,
+      "empty_retrieval": true
+    }
+  ]
+}

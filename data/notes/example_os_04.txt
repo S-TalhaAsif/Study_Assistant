@@ -1,0 +1,1 @@
+A context switch saves the state of one execution unit and restores another.
